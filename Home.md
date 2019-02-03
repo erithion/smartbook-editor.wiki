@@ -20,4 +20,5 @@ Scope: _extended editing functions_
 Scope:
 
 * prev/next misalignment detection
-* 
+* hosted free web service
+* books library
