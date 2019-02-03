@@ -7,7 +7,7 @@ Scope: _ready-to-use app with very basic edit functions_
 * second book is shown indented (basic css)
 * book title/author input fields
 * creates smartbook (haskell integration)
-* runs as executable (electron app)
+* runs as win/linux executable (electron app)
 
 ## Iteration 2 - **Call me Cinderella**
 Scope: _extended editing functions_
