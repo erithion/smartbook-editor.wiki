@@ -22,3 +22,4 @@ Scope:
 * prev/next misalignment detection
 * hosted free web service
 * books library
+* autosave edited data
