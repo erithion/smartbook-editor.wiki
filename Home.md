@@ -15,6 +15,7 @@ Scope: _extended editing functions_
 * menu: open existing smartbook
 * menu: insert from files
 * selection within current book
+* Mac build
 
 ## Iteration 3 - 
 Scope:
