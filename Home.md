@@ -9,7 +9,7 @@ Scope: _ready-to-use app with very basic edit functions_
 - [x] creates smartbook (haskell integration)
 - [x] runs as win/linux executable (electron app)
 
-## Iteration 2 - **Call me Cinderella**
+## Iteration 2 - **Free sandwich**
 Scope: _extended editing functions_
 - [ ] creates chapter markers
 - [ ] menu: open existing smartbook
