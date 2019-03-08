@@ -12,9 +12,9 @@ Scope: _ready-to-use app with very basic edit functions_
 ## Iteration 2 - **Free sandwich**
 Scope: _extended editing functions_
 - [ ] creates chapter markers
-- [ ] menu: open existing smartbook
-- [ ] menu: insert from files
-- [ ] selection within current book
+- [ ] menu: open text files
+- [ ] menu: open existing sb-file
+- [ ] selects only within the current book
 - [ ] Mac build
 
 ## Iteration 3 - 
