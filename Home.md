@@ -1,4 +1,4 @@
-## Iteration 1 - **Spare some change please**
+## Iteration 1 - **Spare some change**
 Scope: _ready-to-use app with very basic edit functions_
 
 - [x] handles inserting of both books*
