@@ -1,4 +1,4 @@
-## Iteration 1 - **Spare some change**
+## Iteration 1 - Alpha - **Spare some change**
 Scope: _ready-to-use app with very basic edit functions_
 
 - [x] handles inserting of both books*
@@ -9,17 +9,13 @@ Scope: _ready-to-use app with very basic edit functions_
 - [x] creates smartbook (haskell integration)
 - [x] runs as win/linux executable (electron app)
 
-=> Alpha
-
-## Iteration 2 - **Free sandwich**
+## Iteration 2 - Beta - **Free sandwich**
 Scope: _extended editing functions_
 - [ ] creates chapter markers
 - [ ] menu: open text files
 - [ ] menu: open existing sb-file
 - [ ] selects only within the current book
 - [ ] Mac build
-
-=> Beta
 
 ## Iteration 3 - 
 Scope:
