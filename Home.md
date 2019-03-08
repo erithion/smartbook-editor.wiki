@@ -9,6 +9,8 @@ Scope: _ready-to-use app with very basic edit functions_
 - [x] creates smartbook (haskell integration)
 - [x] runs as win/linux executable (electron app)
 
+=> Alpha
+
 ## Iteration 2 - **Free sandwich**
 Scope: _extended editing functions_
 - [ ] creates chapter markers
@@ -17,10 +19,11 @@ Scope: _extended editing functions_
 - [ ] selects only within the current book
 - [ ] Mac build
 
+=> Beta
+
 ## Iteration 3 - 
 Scope:
 
 * prev/next misalignment detection
-* hosted free web service
 * books library
 * autosave edited data
